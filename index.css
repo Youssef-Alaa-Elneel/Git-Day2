@@ -2,3 +2,10 @@ h1 {
     color: #fff;
     background-color: black;
 }
+
+h1:hover {
+    color: red;
+    background-color: yellow;
+
+
+}
